@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ja">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>ベルヌーイの微分方程式</title>
+        <link rel="stylesheet" href="../css/style.css">
+        <script src="../js/mathjax.js"></script>
+    </head>
+    <body>
+        <header id="header"></header>
+        <aside id="sidebar"></aside>
+        <main id="contents">
+            <h1>ベルヌーイの微分方程式</h1>
+            <div id="table-of-contents"></div>
+            <section id="1">
+                <h2>ベルヌーイの微分方程式とは</h2>
+                <div class="math">
+                    \[
+                    \frac{dy}{dx}+P(x)y=Q(x)y^n \quad (n\neq0,1)
+                    \]
+                </div>
+                <p>
+                    のように、1階線形微分方程式の右辺に \(y^n\) が掛けられたものを<strong>ベルヌーイの微分方程式</strong>といいます。
+                    ただし、\(n=0\) のときは1階線形微分方程式となり、\(n=1\) のときは変数分離型となるので除外しています。
+                </p>
+            </section>
+            <section id="2">
+                <h2>ベルヌーイの微分方程式の解法</h2>
+                <div class="math">
+                    \[
+                    \frac{dy}{dx} + P(x)y = Q(x)y^n \quad (n\neq0,1)
+                    \]
+                </div>
+                <p>
+                    において、両辺に \(y^{-n}\) を掛けると
+                </p>
+                <div class="math">
+                    \[
+                    y^{-n}\frac{dy}{dx} + P(x)y^{1-n} = Q(x)
+                    \]
+                </div>
+                <p>
+                    ここで、\(z = y^{1-n}\) とおくと 
+                </p>
+                <div class="math">
+                    \[
+                    \frac{dz}{dx} = (1-n)y^{-n}\dfrac{dy}{dx}
+                    \]
+                </div>
+                <p>
+                    であるから
+                </p>
+                <div class="math">
+                    \[
+                    \frac{1}{1-n}\frac{dz}{dx} + P(x)z = Q(x)
+                    \]
+                </div>
+                <p>
+                    整理して
+                </p>
+                <div class="math">
+                    \[
+                    \frac{dz}{dx}+(1-n)P(x)z=(1-n)Q(x)
+                    \]
+                </div>
+                <p>
+                    これは $z$ の1階線形微分方程式です。
+                </p>
+            </section>
+            <section id="ex">
+                <h2>演習問題</h2>
+                <figure class="ex-practice">
+                    <figcaption>問題</figcaption>
+                    <p class="indent">
+                        次の微分方程式を解け。
+                    </p>
+                    <ol>
+                        <li>\(\dfrac{dy}{dx}+\dfrac{2}{x}y=x^2y^3\)</li>
+                        <li>\(\dfrac{dy}{dx}-y=e^xy^2\)</li>
+                    </ol>
+                </div>
+            </section>
+        </main>
+        <footer id="footer"></footer>
+        <script src="../js/header.js"></script>
+        <script src="../js/sidebar.js"></script>
+        <script src="../js/footer.js"></script>
+        <script src="../js/script.js"></script>
+    </body>
+</html>
